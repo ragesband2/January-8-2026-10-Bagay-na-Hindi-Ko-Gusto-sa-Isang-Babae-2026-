@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Bagay na Hindi Ko Gusto sa Isang Babae (2026)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #f39c12;
+            text-shadow: 0 0 10px rgba(243, 156, 18, 0.5);
+        }
+        
+        .year-indicator {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #e74c3c;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+            background: rgba(0, 0, 0, 0.3);
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        th {
+            background: rgba(231, 76, 60, 0.7);
+            color: white;
+        }
+        
+        tr:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .item-number {
+            font-weight: bold;
+            color: #f39c12;
+            font-size: 18px;
+        }
+        
+        .item-text {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        
+        .item-text:hover {
+            background: rgba(52, 152, 219, 0.3);
+            transform: translateX(5px);
+        }
+        
+        .item-image {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+        }
+        
+        .item-image:hover {
+            filter: hue-rotate(90deg) saturate(150%);
+            box-shadow: 0 0 20px #f39c12, 0 0 30px #f39c12, 0 0 40px #f39c12;
+            transform: scale(1.1);
+        }
+        
+        .voice-controls {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .voice-btn {
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            background: #2980b9;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+        
+        .voice-btn.active {
+            background: #e74c3c;
+        }
+        
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: rgba(46, 204, 113, 0.9);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+        
+        .notification.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>10 Bagay na Hindi Ko Gusto sa Isang Babae</h1>
+        <div class="year-indicator">TAON 2026</div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Item</th>
+                    <th>Larawan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="item-number">1</td>
+                    <td class="item-text" data-text="Nanlalaki">Nanlalaki</td>
+                    <td><img src="https://picsum.photos/seed/item1/100/100.jpg" alt="Item 1" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">2</td>
+                    <td class="item-text" data-text="Nabisto akong may harang. Diko na sya mahal.">Nabisto akong may harang. Diko na sya mahal.</td>
+                    <td><img src="https://picsum.photos/seed/item2/100/100.jpg" alt="Item 2" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">3</td>
+                    <td class="item-text" data-text="Ayaw nyako mangabit ayaw nya sa monogamy. Ayaw ko narin sa 1 is to 1.">Ayaw nyako mangabit ayaw nya sa monogamy. Ayaw ko narin sa 1 is to 1.</td>
+                    <td><img src="https://picsum.photos/seed/item3/100/100.jpg" alt="Item 3" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">4</td>
+                    <td class="item-text" data-text="Break up ayaw yun ng mga lalaki kinaiinisan nila yung ex.">Break up ayaw yun ng mga lalaki kinaiinisan nila yung ex.</td>
+                    <td><img src="https://picsum.photos/seed/item4/100/100.jpg" alt="Item 4" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">5</td>
+                    <td class="item-text" data-text="Hindi palaaway walang boyfriend single safe.">Hindi palaaway walang boyfriend single safe.</td>
+                    <td><img src="https://picsum.photos/seed/item5/100/100.jpg" alt="Item 5" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">6</td>
+                    <td class="item-text" data-text="Hindi magaling sa kama.">Hindi magaling sa kama.</td>
+                    <td><img src="https://picsum.photos/seed/item6/100/100.jpg" alt="Item 6" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">7</td>
+                    <td class="item-text" data-text="Gusto ko maraming jowa kung 1 is to 1 gusto nya kasalanan niya yun. Kung ayaw mo maglandi edi huwag.">Gusto ko maraming jowa kung 1 is to 1 gusto nya kasalanan niya yun. Kung ayaw mo maglandi edi huwag.</td>
+                    <td><img src="https://picsum.photos/seed/item7/100/100.jpg" alt="Item 7" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">8</td>
+                    <td class="item-text" data-text="Galit kapag nasira yung trust mahirap ibalik.">Galit kapag nasira yung trust mahirap ibalik.</td>
+                    <td><img src="https://picsum.photos/seed/item8/100/100.jpg" alt="Item 8" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">9</td>
+                    <td class="item-text" data-text="Hindi tanggap sorry sira na love namin.">Hindi tanggap sorry sira na love namin.</td>
+                    <td><img src="https://picsum.photos/seed/item9/100/100.jpg" alt="Item 9" class="item-image"></td>
+                </tr>
+                <tr>
+                    <td class="item-number">10</td>
+                    <td class="item-text" data-text="Puro divorce nalang kung ayaw mo mangabit at ayaw mo loyal sa 1 is to 1 edi huwag.">Puro divorce nalang kung ayaw mo mangabit at ayaw mo loyal sa 1 is to 1 edi huwag.</td>
+                    <td><img src="https://picsum.photos/seed/item10/100/100.jpg" alt="Item 10" class="item-image"></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="voice-controls">
+            <button id="maleVoice" class="voice-btn">Lalaking Boses</button>
+            <button id="femaleVoice" class="voice-btn">Babaeng Boses</button>
+        </div>
+    </div>
+    
+    <div id="notification" class="notification"></div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if browser supports speech synthesis
+            if ('speechSynthesis' in window) {
+                const itemTexts = document.querySelectorAll('.item-text');
+                const maleVoiceBtn = document.getElementById('maleVoice');
+                const femaleVoiceBtn = document.getElementById('femaleVoice');
+                const notification = document.getElementById('notification');
+                
+                let selectedVoice = null;
+                let voices = [];
+                
+                // Function to load voices
+                function loadVoices() {
+                    voices = speechSynthesis.getVoices();
+                    
+                    // Try to find Filipino voices first
+                    const filipinoVoices = voices.filter(voice => voice.lang.includes('fil') || voice.lang.includes('tl'));
+                    
+                    // If no Filipino voices, use English voices
+                    if (filipinoVoices.length === 0) {
+                        const maleVoices = voices.filter(voice => voice.name.includes('Male') || voice.name.includes('male'));
+                        const femaleVoices = voices.filter(voice => voice.name.includes('Female') || voice.name.includes('female'));
+                        
+                        if (maleVoices.length > 0) {
+                            maleVoiceBtn.dataset.voiceIndex = voices.indexOf(maleVoices[0]);
+                        } else if (voices.length > 0) {
+                            maleVoiceBtn.dataset.voiceIndex = 0;
+                        }
+                        
+                        if (femaleVoices.length > 0) {
+                            femaleVoiceBtn.dataset.voiceIndex = voices.indexOf(femaleVoices[0]);
+                        } else if (voices.length > 1) {
+                            femaleVoiceBtn.dataset.voiceIndex = 1;
+                        } else if (voices.length > 0) {
+                            femaleVoiceBtn.dataset.voiceIndex = 0;
+                        }
+                    } else {
+                        // Use Filipino voices
+                        maleVoiceBtn.dataset.voiceIndex = voices.indexOf(filipinoVoices[0]);
+                        femaleVoiceBtn.dataset.voiceIndex = voices.indexOf(filipinoVoices[filipinoVoices.length - 1]);
+                    }
+                }
+                
+                // Load voices immediately and then again when they change
+                loadVoices();
+                if (speechSynthesis.onvoiceschanged !== undefined) {
+                    speechSynthesis.onvoiceschanged = loadVoices;
+                }
+                
+                // Set default voice to female
+                selectedVoice = femaleVoiceBtn.dataset.voiceIndex;
+                femaleVoiceBtn.classList.add('active');
+                
+                // Function to show notification
+                function showNotification(message) {
+                    notification.textContent = message;
+                    notification.classList.add('show');
+                    
+                    setTimeout(() => {
+                        notification.classList.remove('show');
+                    }, 3000);
+                }
+                
+                // Voice button click events
+                maleVoiceBtn.addEventListener('click', function() {
+                    selectedVoice = this.dataset.voiceIndex;
+                    maleVoiceBtn.classList.add('active');
+                    femaleVoiceBtn.classList.remove('active');
+                    showNotification('Lalaking boses ang napili');
+                });
+                
+                femaleVoiceBtn.addEventListener('click', function() {
+                    selectedVoice = this.dataset.voiceIndex;
+                    femaleVoiceBtn.classList.add('active');
+                    maleVoiceBtn.classList.remove('active');
+                    showNotification('Babaeng boses ang napili');
+                });
+                
+                // Text click event for speech
+                itemTexts.forEach(item => {
+                    item.addEventListener('click', function() {
+                        // Cancel any ongoing speech
+                        speechSynthesis.cancel();
+                        
+                        // Create a new speech utterance
+                        const utterance = new SpeechSynthesisUtterance(this.dataset.text);
+                        
+                        // Set the selected voice
+                        if (selectedVoice !== null && voices[selectedVoice]) {
+                            utterance.voice = voices[selectedVoice];
+                        }
+                        
+                        // Set speech parameters
+                        utterance.rate = 0.9; // Slightly slower for better comprehension
+                        utterance.pitch = 1.0;
+                        utterance.volume = 1.0;
+                        
+                        // Speak the text
+                        speechSynthesis.speak(utterance);
+                        
+                        // Visual feedback
+                        this.style.background = 'rgba(52, 152, 219, 0.5)';
+                        setTimeout(() => {
+                            this.style.background = '';
+                        }, 1000);
+                    });
+                });
+            } else {
+                // Browser doesn't support speech synthesis
+                const notification = document.getElementById('notification');
+                notification.textContent = 'Ang iyong browser ay hindi suportado ang text-to-speech feature.';
+                notification.style.background = 'rgba(231, 76, 60, 0.9)';
+                notification.classList.add('show');
+                
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>
